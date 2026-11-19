@@ -1,0 +1,298 @@
+{
+ "title": "Newtown Creek and the Newtown Creek Alliance",
+ "categories": {
+  "industry": "Industry and pollution",
+  "law": "Law and cleanup",
+  "nca": "Restoration and access"
+ },
+ "eras": [
+  {
+   "from": 1850,
+   "to": 1978,
+   "label": "industrial creek"
+  },
+  {
+   "from": 1978,
+   "to": 2010,
+   "label": "spill found, lawsuits"
+  },
+  {
+   "from": 2010,
+   "to": 2026,
+   "label": "Superfund and restoration"
+  }
+ ],
+ "events": [
+  {
+   "id": "t2-1930",
+   "date": "1930",
+   "date_precision": "year",
+   "title": "Creek in its present shape",
+   "text": "Channelized and bulkheaded; nearly the whole creek is bulkheaded today.",
+   "category": "industry",
+   "source_title": "NYC DEP: Newtown Creek",
+   "source_url": "https://www.nyc.gov/site/dep/water/newtown-creek.page",
+   "source_ids": [
+    "N073",
+    "N040"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t2-1967",
+   "date": "1967",
+   "date_precision": "year",
+   "title": "Newtown Creek treatment plant",
+   "text": "DEP Newtown Creek water resource recovery facility dates from 1967.",
+   "category": "industry",
+   "source_title": "NYC DEP: Newtown Creek",
+   "source_url": "https://www.nyc.gov/site/dep/water/newtown-creek.page",
+   "source_ids": [
+    "N073"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t2-1978",
+   "date": "1978",
+   "date_precision": "year",
+   "title": "Greenpoint oil spill discovered",
+   "text": "Coast Guard sees the plume; estimates of 17 to 30 million gallons.",
+   "category": "industry",
+   "source_title": "Newtown Creek Alliance: Greenpoint Oil Spill",
+   "source_url": "https://www.newtowncreekalliance.org/greenpoint-oil-spill/",
+   "source_ids": [
+    "N050",
+    "N051"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t2-2002",
+   "date": "2002",
+   "date_precision": "year",
+   "title": "Newtown Creek Alliance active",
+   "text": "Mission: restoring, revealing and revitalizing the creek.",
+   "category": "nca",
+   "source_title": "Newtown Creek Alliance: Our Mission",
+   "source_url": "https://www.newtowncreekalliance.org/our-mission/",
+   "source_ids": [
+    "N066"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t2-2004",
+   "date": "2004",
+   "date_precision": "year",
+   "title": "Riverkeeper sues ExxonMobil",
+   "text": "Suit over the Greenpoint spill.",
+   "category": "law",
+   "source_title": "Newtown Creek Alliance: Greenpoint Oil Spill",
+   "source_url": "https://www.newtowncreekalliance.org/greenpoint-oil-spill/",
+   "source_ids": [
+    "N082"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t2-2007",
+   "date": "2007-09-29",
+   "date_precision": "day",
+   "title": "Newtown Creek Nature Walk opens",
+   "text": "DEP walk designed by George Trakas.",
+   "category": "nca",
+   "source_title": "NYC DEP press release 07-32",
+   "source_url": "https://www.nyc.gov/html/dep/html/press_releases/07-32pr.shtml",
+   "source_ids": [
+    "N036"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t2-2010a",
+   "date": "2010-09-29",
+   "date_precision": "day",
+   "title": "Superfund listing",
+   "text": "EPA adds Newtown Creek to the National Priorities List.",
+   "category": "law",
+   "source_title": "US EPA Superfund Site Profile: Cleanup Progress",
+   "source_url": "https://cumulis.epa.gov/supercpad/SiteProfiles/index.cfm?fuseaction=second.schedule&id=0206282",
+   "source_ids": [
+    "N042"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t2-2010b",
+   "date": "2010-11-17",
+   "date_precision": "day",
+   "title": "ExxonMobil settlement",
+   "text": "About USD 25 million, incl. a USD 19.5 million fund (later GCEF).",
+   "category": "law",
+   "source_title": "Riverkeeper release, 17 Nov 2010",
+   "source_url": "https://riverkeeper.org/news-events/news/stop-polluters/contaminated-sites/oil-spill-suit",
+   "source_ids": [
+    "N054",
+    "N053",
+    "N055"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t2-2015",
+   "date": "2015",
+   "date_precision": "year",
+   "title": "First Living Dock",
+   "text": "200 sq ft floating habitat, funded by GCEF.",
+   "category": "nca",
+   "source_title": "Newtown Creek Alliance: The Living Dock",
+   "source_url": "https://www.newtowncreekalliance.org/the-living-dock/",
+   "source_ids": [
+    "N057"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t2-2016",
+   "date": "2016",
+   "date_precision": "year",
+   "title": "Ribbed mussel survey",
+   "text": "NCA survey of mussels on the creek edge.",
+   "category": "nca",
+   "source_title": "Newtown Creek Alliance: Filter Feeder Habitat",
+   "source_url": "https://www.newtowncreekalliance.org/bulkhead-habitats/",
+   "source_ids": [
+    "N058"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t2-2017",
+   "date": "2017-06-30",
+   "date_precision": "day",
+   "title": "CSO Long Term Control Plan submitted",
+   "text": "DEP plan; DEC approves it on 27 Jun 2018.",
+   "category": "law",
+   "source_title": "NYC DEP: Newtown Creek fact sheet",
+   "source_url": "https://www.nyc.gov/assets/dep/downloads/pdf/water/nyc-waterways/newtown-creek/newtown-creek-fact-sheet.pdf",
+   "source_ids": [
+    "N070"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t2-2018a",
+   "date": "2018",
+   "date_precision": "year",
+   "title": "Bulkhead habitats in Dutch Kills",
+   "text": "Pilot with Riverkeeper, Billion Oyster Project and Situ.",
+   "category": "nca",
+   "source_title": "Newtown Creek Alliance: Filter Feeder Habitat",
+   "source_url": "https://www.newtowncreekalliance.org/bulkhead-habitats/",
+   "source_ids": [
+    "N059"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t2-2018b",
+   "date": "2018-09",
+   "date_precision": "month",
+   "title": "Second Living Dock, English Kills",
+   "text": "Built summer 2018, placed in September.",
+   "category": "nca",
+   "source_title": "Newtown Creek Alliance: The Living Dock",
+   "source_url": "https://www.newtowncreekalliance.org/the-living-dock/",
+   "source_ids": [
+    "N057"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t2-2018c",
+   "date": "2018",
+   "date_precision": "year",
+   "title": "Newtown Creek Vision Plan",
+   "text": "With Riverkeeper and Perkins+Will: 85 projects.",
+   "category": "nca",
+   "source_title": "Newtown Creek Alliance: Newtown Creek Vision Plan",
+   "source_url": "https://www.newtowncreekalliance.org/newtown-creek-vision-plan/",
+   "source_ids": [
+    "N064"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t2-2021",
+   "date": "2021-04-12",
+   "date_precision": "day",
+   "title": "EPA decision: OU2 (sewer overflows)",
+   "text": "No further action beyond DEP's control plan, with monitoring.",
+   "category": "law",
+   "source_title": "US EPA Superfund Site Profile: Cleanup Activities",
+   "source_url": "https://cumulis.epa.gov/supercpad/SiteProfiles/index.cfm?fuseaction=second.cleanup&id=0206282",
+   "source_ids": [
+    "N044"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t2-2024a",
+   "date": "2024",
+   "date_precision": "year",
+   "title": "Whale Creek oyster cages finished",
+   "text": "Multiyear initiative with Billion Oyster Project.",
+   "category": "nca",
+   "source_title": "Newtown Creek Alliance: Filter Feeder Habitat",
+   "source_url": "https://www.newtowncreekalliance.org/bulkhead-habitats/",
+   "source_ids": [
+    "N060"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t2-2024b",
+   "date": "2024-12-26",
+   "date_precision": "day",
+   "title": "ExxonMobil sells 400 Kingsland Ave",
+   "text": "Its last waterfront parcel on the creek, 10 acres.",
+   "category": "industry",
+   "source_title": "Newtown Creek Alliance. How Can 400 Kingsland Benefit Greenpoint?",
+   "source_url": "https://www.newtowncreekalliance.org/?p=10448",
+   "source_ids": [
+    "T010"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t2-2025",
+   "date": "2025-01-16",
+   "date_precision": "day",
+   "title": "EPA decision: OU4 East Branch",
+   "text": "Interim cleanup: dredge, cap, seal bulkheads.",
+   "category": "law",
+   "source_title": "US EPA Superfund Site Profile: Cleanup Activities",
+   "source_url": "https://cumulis.epa.gov/supercpad/SiteProfiles/index.cfm?fuseaction=second.cleanup&id=0206282",
+   "source_ids": [
+    "N045",
+    "N046"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t2-2026",
+   "date": "2026",
+   "date_precision": "year",
+   "title": "TIDALS summer research fellowship",
+   "text": "Paid fellowship for ages 18 to 25 (2026 call).",
+   "category": "nca",
+   "source_title": "Newtown Creek Alliance: 2026 TIDALS Summer Research Fellowship",
+   "source_url": "https://www.newtowncreekalliance.org/2026-tidals-summer-research-fellowship/",
+   "source_ids": [
+    "N062"
+   ],
+   "checked": true
+  }
+ ]
+}

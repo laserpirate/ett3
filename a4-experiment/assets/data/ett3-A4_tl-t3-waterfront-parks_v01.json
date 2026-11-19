@@ -1,0 +1,277 @@
+{
+ "title": "Williamsburg and Greenpoint waterfront parks",
+ "categories": {
+  "land": "Land and history",
+  "plan": "Plans and zoning",
+  "park": "Parks delivered"
+ },
+ "eras": [
+  {
+   "from": 1600,
+   "to": 1900,
+   "label": "marsh to farms to industry"
+  },
+  {
+   "from": 1900,
+   "to": 2005,
+   "label": "industrial waterfront"
+  },
+  {
+   "from": 2005,
+   "to": 2026,
+   "label": "rezoned: parks parcel by parcel"
+  }
+ ],
+ "events": [
+  {
+   "id": "t3-1600",
+   "date": "1600",
+   "date_precision": "before",
+   "title": "Salt marsh, meadow and forest",
+   "text": "Before European settlement; Bushwick Inlet led inland to wetlands.",
+   "category": "land",
+   "source_title": "NYC Parks. Greenpoint-Williamsburg Waterfront Open Space Master Plan",
+   "source_url": "https://www.nycgovparks.org/sub_your_park/greenpoint_williamsburg_waterfront/images/greenpoint_williamsburg_waterfront_masterplan.pdf",
+   "source_ids": [
+    "T003",
+    "N030"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t3-1861",
+   "date": "1861-10",
+   "date_precision": "month",
+   "title": "USS Monitor built at Bushwick Inlet",
+   "text": "Keel laid at the Continental Iron Works; launched 1862.",
+   "category": "land",
+   "source_title": "NYC Parks. Greenpoint-Williamsburg Waterfront Open Space Master Plan",
+   "source_url": "https://www.nycgovparks.org/sub_your_park/greenpoint_williamsburg_waterfront/images/greenpoint_williamsburg_waterfront_masterplan.pdf",
+   "source_ids": [
+    "T004",
+    "N030"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t3-1900",
+   "date": "1900",
+   "date_precision": "year",
+   "title": "Industry and fill",
+   "text": "Industry replaced the farms by 1900; tidal marshes were filled to push the shoreline out.",
+   "category": "land",
+   "source_title": "NYC Parks. Greenpoint-Williamsburg Waterfront Open Space Master Plan",
+   "source_url": "https://www.nycgovparks.org/sub_your_park/greenpoint_williamsburg_waterfront/images/greenpoint_williamsburg_waterfront_masterplan.pdf",
+   "source_ids": [
+    "T003"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t3-2004",
+   "date": "2004",
+   "date_precision": "year",
+   "title": "Domino refinery closes",
+   "text": "Last major industrial operation on Brooklyn's East River waterfront.",
+   "category": "land",
+   "source_title": "Domino Sugar Factory History",
+   "source_url": "https://www.dominopark.com/domino-sugar-factory-history",
+   "source_ids": [
+    "N004"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t3-2005",
+   "date": "2005-05-11",
+   "date_precision": "day",
+   "title": "2005 rezoning adopted",
+   "text": "Nearly 200 blocks; about 28 acres mapped as park at Bushwick Inlet; up to 49 acres of open space.",
+   "category": "plan",
+   "source_title": "NYC Department of City Planning. Greenpoint-Williamsburg Rezoning",
+   "source_url": "https://www.nyc.gov/assets/planning/download/pdf/plans/greenpoint-williamsburg/greenpointwill.pdf",
+   "source_ids": [
+    "T007",
+    "N074",
+    "N015"
+   ],
+   "checked": true,
+   "pivot": true,
+   "promised": "28 acres at Bushwick Inlet"
+  },
+  {
+   "id": "t3-2007a",
+   "date": "2007",
+   "date_precision": "year",
+   "title": "East River State Park opens",
+   "text": "Seven acre state park.",
+   "category": "park",
+   "source_title": "The Architect's Newspaper, 25 Aug 2020",
+   "source_url": "https://www.archpaper.com/2020/08/brooklyn-east-river-state-park-renamed-in-honor-of-marsha-p-johnson/",
+   "source_ids": [
+    "N010"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t3-2007b",
+   "date": "2007",
+   "date_precision": "year",
+   "title": "Friends of Bushwick Inlet Park formed",
+   "text": "Campaign: Where's Our Park.",
+   "category": "plan",
+   "source_title": "Friends of Bushwick Inlet Park: History",
+   "source_url": "https://bushwickinletpark.org/history/",
+   "source_ids": [
+    "N028"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t3-2008",
+   "date": "2008",
+   "date_precision": "approx",
+   "title": "Open Space Master Plan",
+   "text": "NYC Parks with EDAW and Weisz + Yoes: over 50 acres, incl. a 28 acre park. Year from the file date only.",
+   "category": "plan",
+   "source_title": "NYC Parks. Greenpoint-Williamsburg Waterfront Open Space Master Plan",
+   "source_url": "https://www.nycgovparks.org/sub_your_park/greenpoint_williamsburg_waterfront/images/greenpoint_williamsburg_waterfront_masterplan.pdf",
+   "source_ids": [
+    "T005",
+    "T006"
+   ],
+   "checked": false
+  },
+  {
+   "id": "t3-2010",
+   "date": "2010",
+   "date_precision": "year",
+   "title": "Bushwick Inlet Park first field",
+   "text": "Soccer field at 86 Kent Ave; community house 2013.",
+   "category": "park",
+   "source_title": "Friends of Bushwick Inlet Park: History",
+   "source_url": "https://bushwickinletpark.org/history/",
+   "source_ids": [
+    "N017"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t3-2012",
+   "date": "2012",
+   "date_precision": "year",
+   "title": "WNYC Transmitter Park opens",
+   "text": "6.61 acres on the former radio tower site.",
+   "category": "park",
+   "source_title": "NYC Parks: WNYC Transmitter Park",
+   "source_url": "https://www.nycgovparks.org/parks/transmitter-park",
+   "source_ids": [
+    "N031"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t3-2014",
+   "date": "2014",
+   "date_precision": "year",
+   "title": "Motiva parcel bought",
+   "text": "About USD 5 million.",
+   "category": "plan",
+   "source_title": "Friends of Bushwick Inlet Park: Motiva Section Opens April 30th",
+   "source_url": "https://bushwickinletpark.org/motiva-section-opens-april-30th/",
+   "source_ids": [
+    "N024"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t3-2016",
+   "date": "2016-11-21",
+   "date_precision": "day",
+   "title": "CitiStorage parcel bought",
+   "text": "USD 160 million, the last parcel.",
+   "category": "plan",
+   "source_title": "The Real Deal, 22 Nov 2016",
+   "source_url": "https://therealdeal.com/2016/11/22/city-reaches-deal-to-buy-citistorage-site-for-160m/",
+   "source_ids": [
+    "N022",
+    "N021"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t3-2018",
+   "date": "2018-06",
+   "date_precision": "month",
+   "title": "Domino Park opens",
+   "text": "Designed by Field Operations, the Freshkills Park designer.",
+   "category": "park",
+   "source_title": "Field Operations: Domino Park",
+   "source_url": "https://www.fieldoperations.net/project-details/project/domino-park.html",
+   "source_ids": [
+    "N001",
+    "N005"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t3-2020",
+   "date": "2020-08-24",
+   "date_precision": "day",
+   "title": "Renamed Marsha P. Johnson State Park",
+   "text": "First New York state park named for an LGBT person.",
+   "category": "park",
+   "source_title": "The Architect's Newspaper, 25 Aug 2020",
+   "source_url": "https://www.archpaper.com/2020/08/brooklyn-east-river-state-park-renamed-in-honor-of-marsha-p-johnson/",
+   "source_ids": [
+    "N010",
+    "N011"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t3-2022",
+   "date": "2022-04",
+   "date_precision": "month",
+   "title": "50 Kent Ave section opens",
+   "text": "Former gas holder site, remediated 2017.",
+   "category": "park",
+   "source_title": "Friends of Bushwick Inlet Park: History; Sustainable Design",
+   "source_url": "https://bushwickinletpark.org/history/",
+   "source_ids": [
+    "N019"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t3-2026a",
+   "date": "2026-04-30",
+   "date_precision": "day",
+   "title": "Motiva section opens",
+   "text": "Bushwick Inlet: soft edge, boat access, oyster research stations; about 9 acres of the park now usable.",
+   "category": "park",
+   "source_title": "Friends of Bushwick Inlet Park: Motiva Section Opens April 30th",
+   "source_url": "https://bushwickinletpark.org/motiva-section-opens-april-30th/",
+   "source_ids": [
+    "N024",
+    "N025"
+   ],
+   "checked": true,
+   "delivered": "about 9 usable acres of the park"
+  },
+  {
+   "id": "t3-2026b",
+   "date": "2026-10-01",
+   "date_precision": "day",
+   "title": "Box Street Park construction announced",
+   "text": "2.5 acres on Newtown Creek, expected 2028.",
+   "category": "plan",
+   "source_title": "NYC Mayor's Office: Box Street Park is Finally Underway",
+   "source_url": "https://www.nyc.gov/mayors-office/news/2026/10/after-decades-of-delays--mayor-mamdani-announces-greenpoint-s-bo",
+   "source_ids": [
+    "N034"
+   ],
+   "checked": true
+  }
+ ]
+}

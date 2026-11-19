@@ -1,0 +1,324 @@
+{
+ "title": "Applied nucleation: experiments and park, 1948 to 2023",
+ "categories": {
+  "fk": "Fresh Kills (NY)",
+  "nj": "New Jersey landfills",
+  "paper": "Papers and data",
+  "park": "Fresh Kills Park"
+ },
+ "eras": [
+  {
+   "from": 1948,
+   "to": 2001,
+   "label": "Fresh Kills landfill in operation"
+  },
+  {
+   "from": 2001,
+   "to": 2026,
+   "label": "Freshkills Park"
+  }
+ ],
+ "events": [
+  {
+   "id": "t1-1948",
+   "date": "1948",
+   "date_precision": "year",
+   "title": "Fresh Kills landfill opens",
+   "text": "Staten Island landfill opens; it grows to four mounds.",
+   "category": "park",
+   "source_title": "Freshkills Park FAQs",
+   "source_url": "https://freshkillspark.org/the-park/faqs",
+   "source_ids": [
+    "F001",
+    "F010"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t1-1976",
+   "date": "1976",
+   "date_precision": "year",
+   "title": "Edgeboro landfill planting (NJ)",
+   "text": "Experimental woodland on Edgeboro Landfill, East Brunswick; later used as a comparison.",
+   "category": "nj",
+   "source_title": "Oregon Metro records archive copy of Robinson and Handel 1993",
+   "source_url": "https://rim.oregonmetro.gov/WebDrawer/Record/704645/File/document",
+   "source_ids": [
+    "S02"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t1-1989",
+   "date": "1989-1990",
+   "date_precision": "season",
+   "title": "Fresh Kills plantation A installed",
+   "text": "NYC Department of Sanitation plants coastal scrub mixes, Fall 1989 and Spring 1990.",
+   "category": "fk",
+   "source_title": "Oregon Metro records archive copy of Robinson and Handel 1993",
+   "source_url": "https://rim.oregonmetro.gov/WebDrawer/Record/704645/File/document",
+   "source_ids": [
+    "S02",
+    "S03"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t1-1991a",
+   "date": "1991",
+   "date_precision": "year",
+   "title": "New Jersey Meadowlands clusters B planted",
+   "text": "16 plots of 10 x 10 m on a 6 ha landfill site, under 3% of its area.",
+   "category": "nj",
+   "source_title": "Corbin J.D. Robinson G.R. Hafkemeyer L.M. and Handel S.N. 2016. A long-term evaluation of applied nucleation as a strategy to facilitate forest restoration. Ecological Applications 26(1): 104 to 114. doi:10.1890/15-0075",
+   "source_url": "https://doi.org/10.1890/15-0075",
+   "source_ids": [
+    "S05",
+    "S06"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t1-1991b",
+   "date": "1991-06",
+   "date_precision": "month",
+   "title": "Fresh Kills A censused",
+   "text": "One census in the second growing season: 1079 woody seedlings, 95% from outside the plantation.",
+   "category": "fk",
+   "source_title": "Robinson G.R. and Handel S.N. 1993. Forest restoration on a closed landfill: rapid addition of new species by bird dispersal. Conservation Biology 7(2): 271 to 278. doi:10.1046/j.1523-1739.1993.07020271.x",
+   "source_url": "https://doi.org/10.1046/j.1523-1739.1993.07020271.x",
+   "source_ids": [
+    "S01",
+    "S02"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t1-1992a",
+   "date": "1992-03",
+   "date_precision": "month",
+   "title": "Paper: Edgeboro after 14 years",
+   "text": "Robinson, Handel and Schmalhofer, Environmental Management 16: 265 to 271 (citation only).",
+   "category": "paper",
+   "source_title": "Robinson G.R. Handel S.N. and Schmalhofer V.R. 1992. Survival reproduction and recruitment of woody plants after 14 years on a reforested landfill. Environmental Management 16: 265 to 271. doi:10.1007/BF02393832",
+   "source_url": "https://doi.org/10.1007/BF02393832",
+   "source_ids": [
+    "S07"
+   ],
+   "checked": false
+  },
+  {
+   "id": "t1-1992b",
+   "date": "1992-09-01",
+   "date_precision": "day",
+   "title": "NSF award: patch-size experiment at Fresh Kills",
+   "text": "Patches of woody plants in a randomized block design; seed rain, recruitment, herbivory, soils.",
+   "category": "fk",
+   "source_title": "NSF Award 9200082. CRB: Stimulation of Woodland Restoration: Initial Patch Size Effects on Spread of Vegetation and on Soil Development",
+   "source_url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=9200082",
+   "source_ids": [
+    "S08"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t1-1993",
+   "date": "1993-06",
+   "date_precision": "month",
+   "title": "Paper: Forest restoration on a closed landfill",
+   "text": "Robinson and Handel, Conservation Biology 7: 271 to 278.",
+   "category": "paper",
+   "source_title": "Robinson G.R. and Handel S.N. 1993. Forest restoration on a closed landfill: rapid addition of new species by bird dispersal. Conservation Biology 7(2): 271 to 278. doi:10.1046/j.1523-1739.1993.07020271.x",
+   "source_url": "https://doi.org/10.1046/j.1523-1739.1993.07020271.x",
+   "source_ids": [
+    "S01"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t1-1996",
+   "date": "1996-12",
+   "date_precision": "month",
+   "title": "South Mound capped",
+   "text": "425 acres capped.",
+   "category": "park",
+   "source_title": "Landfill-to-Park Timeline: 1996 South Mound Capped",
+   "source_url": "https://timeline.freshkillspark.org/1996/12/south-mound-capped/",
+   "source_ids": [
+    "F012"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t1-1998",
+   "date": "1998-08-15",
+   "date_precision": "day",
+   "title": "Second NSF award (SUNY Albany), to 2004",
+   "text": "A separate collaborative award continuing the experiment: long-term effects of spatial and biotic pattern at Fresh Kills.",
+   "category": "fk",
+   "source_title": "NSF Award 9727545. CRB: Collaborative Research: Stimulating Woodland Restoration: Long Term Effects of Spatial and Biotic Pattern",
+   "source_url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=9727545",
+   "source_ids": [
+    "S09"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t1-2000",
+   "date": "2000-02",
+   "date_precision": "month",
+   "title": "Paper: Directing spatial patterns of recruitment",
+   "text": "Robinson and Handel, Ecological Applications 10: 174 to 188 (citation only).",
+   "category": "paper",
+   "source_title": "Robinson G.R. and Handel S.N. 2000. Directing spatial patterns of recruitment during an experimental urban woodland reclamation. Ecological Applications 10(1): 174 to 188. doi:10.1890/1051-0761(2000)010[0174:DSPORD]2.0.CO;2",
+   "source_url": "https://doi.org/10.1890/1051-0761(2000)010[0174:DSPORD]2.0.CO;2",
+   "source_ids": [
+    "S04"
+   ],
+   "checked": false
+  },
+  {
+   "id": "t1-2001a",
+   "date": "2001-03-22",
+   "date_precision": "day",
+   "title": "Last barge to Fresh Kills",
+   "text": "Household garbage ends after 53 years.",
+   "category": "park",
+   "source_title": "The Last Barge to Fresh Kills Landfill (blog, 03.11.19)",
+   "source_url": "https://freshkillspark.org/blog/last-barge-to-fresh-kills-landfill",
+   "source_ids": [
+    "F003"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t1-2001b",
+   "date": "2001-12-18",
+   "date_precision": "day",
+   "title": "Lifescape wins the design competition",
+   "text": "Field Operations scheme selected.",
+   "category": "park",
+   "source_title": "DCP press release 022-01, December 18, 2001",
+   "source_url": "https://www.nyc.gov/assets/planning/download/pdf/about/press-releases/pr121801.pdf",
+   "source_ids": [
+    "F026"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t1-2002",
+   "date": "2002-04",
+   "date_precision": "month",
+   "title": "Paper: Experimental techniques",
+   "text": "Robinson, Handel and Mattei: up to 95% of seed rain fell near the clusters closest to seed sources.",
+   "category": "paper",
+   "source_title": "Robinson G.R. Handel S.N. and Mattei J. 2002. Experimental techniques for evaluating the success of restoration projects. Korean Journal of Ecology 25(1): 1 to 7. doi:10.5141/JEFB.2002.25.1.001",
+   "source_url": "https://koreascience.or.kr/article/JAKO200211921033520.page?lang=ko",
+   "source_ids": [
+    "S10"
+   ],
+   "checked": false
+  },
+  {
+   "id": "t1-2006",
+   "date": "2006-04-06",
+   "date_precision": "day",
+   "title": "Draft Master Plan released",
+   "text": "2,200 acres, three 10-year phases.",
+   "category": "park",
+   "source_title": "DCP press release, April 6, 2006",
+   "source_url": "https://www.nyc.gov/assets/planning/download/pdf/about/press-releases/pr040606.pdf",
+   "source_ids": [
+    "F028",
+    "F030"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t1-2010",
+   "date": "2010-2011",
+   "date_precision": "season",
+   "title": "New Jersey site resampled",
+   "text": "19 years after planting: forest cover from none to 59%.",
+   "category": "nj",
+   "source_title": "Corbin J.D. Robinson G.R. Hafkemeyer L.M. and Handel S.N. 2016. A long-term evaluation of applied nucleation as a strategy to facilitate forest restoration. Ecological Applications 26(1): 104 to 114. doi:10.1890/15-0075",
+   "source_url": "https://doi.org/10.1890/15-0075",
+   "source_ids": [
+    "S05"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t1-2012",
+   "date": "2012-10",
+   "date_precision": "month",
+   "title": "Schmul Park opens",
+   "text": "Redesigned by Field Operations; opened October 2012.",
+   "category": "park",
+   "source_title": "James Corner Field Operations, Freshkills Park project page",
+   "source_url": "https://www.fieldoperations.net/project-details/project/freshkills-park.html",
+   "source_ids": [
+    "F032",
+    "F033"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t1-2015a",
+   "date": "2015-06-15",
+   "date_precision": "day",
+   "title": "Dryad data published",
+   "text": "Plot locations and tree counts from the New Jersey study.",
+   "category": "paper",
+   "source_title": "Corbin et al. 2015. Data from: A long-term evaluation of applied nucleation. Dryad. doi:10.5061/dryad.m4m9v",
+   "source_url": "https://doi.org/10.5061/dryad.m4m9v",
+   "source_ids": [
+    "S06"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t1-2015b",
+   "date": "2015",
+   "date_precision": "year",
+   "title": "Freshkills afforestation plots planted",
+   "text": "USDA Forest Service and partners plant test plots at North Park, fall 2015.",
+   "category": "park",
+   "source_title": "Afforestation Strategies",
+   "source_url": "https://freshkillspark.org/scientific-research/afforestation-strategies",
+   "source_ids": [
+    "F052"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t1-2016",
+   "date": "2016-01",
+   "date_precision": "month",
+   "title": "Paper: long-term evaluation of applied nucleation",
+   "text": "Corbin et al.: forest did not spread outward from the clusters.",
+   "category": "paper",
+   "source_title": "Corbin J.D. Robinson G.R. Hafkemeyer L.M. and Handel S.N. 2016. A long-term evaluation of applied nucleation as a strategy to facilitate forest restoration. Ecological Applications 26(1): 104 to 114. doi:10.1890/15-0075",
+   "source_url": "https://doi.org/10.1890/15-0075",
+   "source_ids": [
+    "S05"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t1-2023",
+   "date": "2023-10",
+   "date_precision": "month",
+   "title": "North Park Phase 1 opens",
+   "text": "21 acres.",
+   "category": "park",
+   "source_title": "James Corner Field Operations, Freshkills Park project page",
+   "source_url": "https://www.fieldoperations.net/project-details/project/freshkills-park.html",
+   "source_ids": [
+    "F032",
+    "F037"
+   ],
+   "checked": true
+  }
+ ]
+}
