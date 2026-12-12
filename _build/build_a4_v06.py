@@ -182,6 +182,7 @@ def wc_html(further):
         s = re.sub(r"\s*\(month inferred\)", "", s); s = re.sub(r",? headline to check\.?", ".", s); s = re.sub(r"\s*\(byline [^)]*\)", "", s)
         s = re.sub(r"^[a-z0-9.-]+\.(com|org|net)\. ", "", s)
         s = re.sub(r"\s*\([0-9a-f]{32}\)", "", s)
+        s = re.sub(r"Article of (\d{1,2} \w+ \d{4})\.", r"News report, \1.", s)
         s = re.sub(r"(https?://[^\s<]+?)(\.?)(?=\s|$)", lambda m: '<a href="%s">%s</a>%s' % (m.group(1), re.sub(r"^https?://(www\.)?([^/]+).*$", r"\2", m.group(1)), m.group(2)), s)
         return s
     if further:
