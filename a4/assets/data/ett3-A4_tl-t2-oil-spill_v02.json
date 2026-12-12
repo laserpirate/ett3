@@ -91,7 +91,7 @@
    "source_url": "https://www.newtowncreekalliance.org/greenpoint-oil-spill/",
    "source_ids": [
     "R1-017",
-    "R1-041"
+    "R1-042"
    ],
    "checked": true
   },
@@ -302,7 +302,7 @@
    ],
    "checked": true,
    "pivot": true,
-   "promised": "full cleanup plus USD 19.5 million for Greenpoint"
+   "promised": "cleanup under a consent decree plus USD 19.5 million for Greenpoint"
   },
   {
    "id": "t2-2011",
@@ -555,9 +555,9 @@
    "date": "2024-09-25",
    "date_precision": "day",
    "title": "GCEF closes",
-   "text": "State reports USD 68.6 million invested (USD 18.2 million in grants plus match): 77 grants, 50 projects.",
+   "text": "State reports USD 68.6 million invested (USD 18.2 million in grants plus match) in 77 grants; the final report counts 50 projects.",
    "category": "nca",
-   "source_title": "NY Attorney General: press release, 25 Sep 2024",
+   "source_title": "NY Attorney General: press release, 25 Sep 2024; GCEF final report, p.13",
    "source_url": "https://ag.ny.gov/press-release/2024/attorney-general-james-and-dec-interim-commissioner-mahar-announce-completion",
    "source_ids": [
     "R1-037",

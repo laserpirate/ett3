@@ -26,14 +26,14 @@ What it is
 What makes it work
 
 1. Low unit cost.
-   - The methodology page says the sensor is built from "low-cost components" so that many can be deployed. Verified: https://www.floodnet.nyc/methodology
+   - The methodology page says the sensor is built from low-cost components so that many can be deployed. Verified: https://www.floodnet.nyc/methodology
    - Cost figure: about USD 200 per sensor, as reported in an Eos research spotlight by Sarah Derouin (9 May 2024) on the Mydlarz et al. paper. Verified on that page, which is a science news page, not the project's own page: https://eos.org/research-spotlights/alerting-communities-to-hyperlocalized-urban-flooding
    - A second figure, about USD 250 from a 2022 City slide deck, was seen only in a search summary; the PDF could not be read. Unverified; do not print.
    - No cost figure appears on floodnet.nyc itself (home, about, methodology and community engagement pages checked).
 2. A simple sensor that needs no city power or network.
-   - An ultrasonic range finder measures the distance to the surface below it; readings are taken "every minute"; the sensor must sit directly above the monitored spot; photos show street sign mounts; data go out over a cellular network. Verified: https://www.floodnet.nyc/methodology
+   - An ultrasonic range finder measures the distance to the surface below it; readings are taken every minute; the sensor must sit directly above the monitored spot; photos show street sign mounts; data go out over a cellular network. Verified: https://www.floodnet.nyc/methodology
    - Solar panel, battery and LoRa radio in the pilot units; firmware, software and hardware design files public on GitHub; pilot of seven sensors (Gowanus, Hamilton Beach, Rockaway). Verified in the NYU release of 6 Oct 2021: https://engineering.nyu.edu/news/floodnet-hyperlocal-flood-sensors-support-real-time-flood-monitoring-flood-response-and-urban
-   - Depth accuracy "better than 25-millimeter accuracy" (Eos wording). Verified: https://eos.org/research-spotlights/alerting-communities-to-hyperlocalized-urban-flooding
+   - Depth accuracy accuracy better than 25 mm (Eos wording). Verified: https://eos.org/research-spotlights/alerting-communities-to-hyperlocalized-urban-flooding
    - The paper: Mydlarz et al. 2024, Water Resources Research 60(5); abstract calls the sensors compact, rugged and low-cost and reports 87 sensors in five boroughs. Verified (repository record): https://repository.library.noaa.gov/view/noaa/68675
 3. Siting with communities.
    - Sites are chosen by combining resident and agency suggestions, predicted flooding from the City's stormwater and coastal flood maps, and available street infrastructure. Verified: https://www.floodnet.nyc/methodology
@@ -42,9 +42,9 @@ What makes it work
    - A Community Engagement Manager was hired in 2023; monthly community office hours run with Waterfront Alliance; a workshop series of three modules covers sensors, data access and resilience priorities. Verified: https://www.floodnet.nyc/about and https://www.floodnet.nyc/community-engagement
 4. Open data.
    - Public dashboard: https://dataviz.floodnet.nyc/ (linked from the home page; the dashboard itself was not opened in this run).
-   - NYC Open Data, published under the Department of Environmental Protection: sensor metadata (location, install date, a "Tidally Influenced" field) and flood events (start, end, maximum depth, durations, depth time series). An event is a run of "water depth measurements greater than 10 mm". Verified: https://data.cityofnewyork.us/api/views/kb2e-tjy3.json and https://data.cityofnewyork.us/api/views/aq7i-eu5q.json
+   - NYC Open Data, published under the Department of Environmental Protection: sensor metadata (location, install date, a "Tidally Influenced" field) and flood events (start, end, maximum depth, durations, depth time series). An event is a run of water depth readings above 10 mm. Verified: https://data.cityofnewyork.us/api/views/kb2e-tjy3.json and https://data.cityofnewyork.us/api/views/aq7i-eu5q.json
 5. University and city partnership with a path to scale.
-   - 2020: collaboration began and first sensors installed. 2022: DEP "commissioned FloodNet to install 500 sensors". 2024: 250 sensors across the five boroughs. Verified: https://www.floodnet.nyc/about
+   - 2020: collaboration began and first sensors installed. 2022: DEP hired FloodNet to install 500 sensors. 2024: 250 sensors across the five boroughs. Verified: https://www.floodnet.nyc/about
    - The home page links a press release whose URL mentions a dollar amount; the amount is not stated in the page text and is not used here. Unverified.
 
 What the group can borrow (proposed)
@@ -54,7 +54,7 @@ What the group can borrow (proposed)
 - Publish the readings in the open, with a plain definition of an "event".
 - Pair a research team (design, analysis) with the agencies that own the poles, the parks and the data portal.
 
-Limits for ecology: FloodNet measures water depth over pavement at street poles. It does not measure soil saturation, salinity or anything inside a planting bed. A caveat on its own site: after snow the readings "likely reflect the presence of snow". Verified: https://www.floodnet.nyc/
+Limits for ecology: FloodNet measures water depth over pavement at street poles. It does not measure soil saturation, salinity or anything inside a planting bed. A caveat on its own site: after snow the readings may reflect snow rather than water. Verified: https://www.floodnet.nyc/
 
 What is near the sites (group files): 26 FloodNet sensors in the study bbox and 56 in the wider sensor box; 87 flood events for study bbox sensors; one traced event at Richardson St and N 11th St on 2025-10-30, maximum 10.71 in, about 0.7 km from the state park. Counts of all "water level, quality, currents" points: 33 in the map frame, 8 within 1000 m, 3 within 500 m of the sites; the counts file does not split these by network. Map 2 shows FloodNet points at the north edge of the Bushwick Inlet site outline (read by eye from the map image, not measured).
 
