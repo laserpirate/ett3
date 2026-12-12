@@ -60,7 +60,7 @@ def prevnext(cur, depth):
 def foot(stamp, depth):
     sw = json.load(open(os.path.join(SRC, "page.json"), encoding="utf-8")).get("software", "Python, Claude")
     return ('<footer>ett3 group · GSD ett3, Assignment 4 · updated %s · <a href="https://github.com/laserpirate/ett3">repo</a><br>'
-            'Tree forms: PK-F26 plant kit traces; Trees typeface by Katie Holten (About Trees, 2015). Software: %s. '
+            'Tree forms: course plant kit traces; Trees typeface by Katie Holten (About Trees, 2015). Software: %s. '
             'Map data: NYC Open Data, FEMA NFHL, NYS, NJDEP, US Census TIGER; terrain USGS 3DEP. Full sources on the Resources page.</footer></div>\n'
             '<div id="lb" role="dialog" aria-label="Image viewer"><div class="bar"><span></span><button type="button" class="pv" aria-label="Previous">Prev</button>'
             '<button type="button" class="nx" aria-label="Next">Next</button><a class="full" href="#">full size</a><button type="button" class="x" aria-label="Close">Close</button></div>'
@@ -110,7 +110,7 @@ details.fn{margin:30px 0;font-size:14px;color:var(--contour)}details.fn summary{
 @media (max-width:1100px){header.top .nav{overflow-x:auto}header.top .nav a{font-size:13px;padding:14px 10px}}
 @media (max-width:800px){.pt,.cards,.pgrid{grid-template-columns:1fr}.ph h1{font-size:26px}
  header.top{flex-wrap:wrap}header.top .home{width:100%;padding:8px 14px;font-size:17px}header.top .nav{flex-wrap:wrap;overflow:visible}
- header.top .nav a{flex:1 1 25%;padding:7px 4px;font-size:12px;border-bottom:1px solid var(--ink)}body{padding-top:110px}html{scroll-padding-top:116px}[id]{scroll-margin-top:116px}}
+ header.top .nav a{flex:1 1 25%;padding:7px 3px;font-size:11.5px;line-height:1.25;border-bottom:1px solid var(--ink)}body{padding-top:156px}html{scroll-padding-top:162px}[id]{scroll-margin-top:116px}}
 @media (max-width:800px){.cmp{grid-template-columns:1fr}}
 """
 
@@ -179,6 +179,9 @@ def wc_html(further):
     def ent(w):
         s = e(w["text"])
         s = re.sub(r"\*([^*]+)\*", lambda m: "<i>" + m.group(1) + "</i>", s)
+        s = re.sub(r"\s*\(month inferred\)", "", s); s = re.sub(r",? headline to check\.?", ".", s); s = re.sub(r"\s*\(byline [^)]*\)", "", s)
+        s = re.sub(r"^[a-z0-9.-]+\.(com|org|net)\. ", "", s)
+        s = re.sub(r"\s*\([0-9a-f]{32}\)", "", s)
         s = re.sub(r"(https?://[^\s<]+?)(\.?)(?=\s|$)", lambda m: '<a href="%s">%s</a>%s' % (m.group(1), re.sub(r"^https?://(www\.)?([^/]+).*$", r"\2", m.group(1)), m.group(2)), s)
         return s
     if further:
