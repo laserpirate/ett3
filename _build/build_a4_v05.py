@@ -15,7 +15,7 @@ ROBOTS_META = '<meta name="robots" content="noindex, nofollow, noai, noimageai">
 NAV = [("", "Introduction"), ("4a-case-study/", "Case study"), ("principles/", "Principles"), ("site-north-brooklyn/", "North Brooklyn"),
        ("found-instruments/", "Measure"), ("timelines/", "Timelines"), ("sheets/", "Sheets"), ("resources/", "Resources")]
 GONE = {"workspace/": "", "bridge/": "site-north-brooklyn/"}  # old pages: redirect stubs inside a4/
-WC_JSON = os.path.join(LANE, "08_docs", "ett3-A4_works-cited_v03.json") if os.path.exists(os.path.join(LANE, "08_docs", "ett3-A4_works-cited_v03.json")) else os.path.join(LANE, "08_docs", "ett3-A4_works-cited_v02.json") if os.path.exists(os.path.join(LANE, "08_docs", "ett3-A4_works-cited_v02.json")) else os.path.join(LANE, "08_docs", "ett3-A4_works-cited_v01.json")
+WC_JSON = next(os.path.join(LANE, "08_docs", "ett3-A4_works-cited_%s.json" % v) for v in ("v04", "v03", "v02", "v01") if os.path.exists(os.path.join(LANE, "08_docs", "ett3-A4_works-cited_%s.json" % v)))
 RAW_EXT = (".geojson", ".gpkg", ".shp", ".shx", ".dbf", ".zip", ".csv", ".tif", ".tiff", ".kml", ".env")
 NAME_RX = None  # built in gate() from SCRUB_TOKENS in the lane secrets.env (outside the repo); the mail domain is always added
 LOCK_RX = re.compile(r"type=[\"']?password|\b(passwords?|passphrase|unlock|locked|encrypt\w*|decrypt\w*|staticrypt|crypto)\b", re.I)
@@ -83,7 +83,7 @@ A4_CSS = """.draft{color:var(--proxy);font-style:italic}.tag{display:inline-bloc
 .lead{font-size:18px;max-width:860px}.prose{max-width:860px}.prose li{margin-bottom:4px}
 table.t{border-collapse:collapse;font-size:15px;width:100%;margin:8px 0 16px}table.t th,table.t td{padding:6px 8px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
 table.t th{background:var(--ground);font-weight:600}table.t td.blank{height:30px;background:#fff;border:1px dashed var(--proxy)}
-.tw{overflow-x:auto}.wrap p,.wrap li,.wrap td{overflow-wrap:anywhere}.cmp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.cmp>div{border:1px solid var(--rule);padding:12px 14px;background:var(--ground)}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch}.tw table.t{min-width:640px}.wrap p,.wrap li{overflow-wrap:anywhere}.wrap td{overflow-wrap:normal;word-break:normal;hyphens:none}.cmp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.cmp>div{border:1px solid var(--rule);padding:12px 14px;background:var(--ground)}
 .cmp h3{margin:0 0 8px;font-size:17px}.cmp p{margin:6px 0;font-size:15px}.src{font-size:13px;color:var(--contour)}.src li{margin-bottom:3px;word-break:break-word}
 .fig2 .card img{aspect-ratio:auto;object-fit:contain}.card .cap{display:block;font-size:12px;color:var(--proxy)}
 .box{border:1px solid var(--water);padding:12px 14px;margin:16px 0;font-size:15px}.box h3{margin:0 0 6px;font-size:16px}
