@@ -14,7 +14,7 @@ SRC = os.path.join(LANE, "00_share", "site_src_v03")
 ROBOTS_META = '<meta name="robots" content="noindex, nofollow, noai, noimageai">'
 NAV = [("", "Overview"), ("4a-case-study/", "4a Case Study"), ("site-north-brooklyn/", "4b North Brooklyn"), ("found-instruments/", "Found Instruments"),
        ("timelines/", "Timelines"), ("sheets/", "Sheets"), ("resources/", "Resources"), ("preview/", "Preview"), ("workspace/", "Workspace")]
-WC_JSON = os.path.join(LANE, "08_docs", "ett3-A4_works-cited_v02.json") if os.path.exists(os.path.join(LANE, "08_docs", "ett3-A4_works-cited_v02.json")) else os.path.join(LANE, "08_docs", "ett3-A4_works-cited_v01.json")
+WC_JSON = os.path.join(LANE, "08_docs", "ett3-A4_works-cited_v03.json") if os.path.exists(os.path.join(LANE, "08_docs", "ett3-A4_works-cited_v03.json")) else os.path.join(LANE, "08_docs", "ett3-A4_works-cited_v02.json") if os.path.exists(os.path.join(LANE, "08_docs", "ett3-A4_works-cited_v02.json")) else os.path.join(LANE, "08_docs", "ett3-A4_works-cited_v01.json")
 RAW_EXT = (".geojson", ".gpkg", ".shp", ".shx", ".dbf", ".zip", ".csv", ".tif", ".tiff", ".kml", ".env")
 NAME_RX = None  # built in gate() from SCRUB_TOKENS in the lane secrets.env (outside the repo); the mail domain is always added
 LOCK_RX = re.compile(r"type=[\"']?password|\b(passwords?|passphrase|unlock|locked|encrypt\w*|decrypt\w*|staticrypt|crypto)\b", re.I)
