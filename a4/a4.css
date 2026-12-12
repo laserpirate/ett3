@@ -21,7 +21,7 @@ body{padding-top:52px}.ph{margin:28px 0 8px}.ph h1{font-size:34px;line-height:1.
 .hero{margin:18px 0}.hero img{width:100%;height:auto;display:block;border:1px solid var(--rule)}
 .pt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:28px;align-items:center;margin:34px 0;border-top:1px solid var(--rule);padding-top:24px}
 .pt h2{margin:0 0 8px;font-size:24px}.pt p{margin:6px 0;font-size:17px;max-width:620px}.pt img{width:100%;height:auto}
-.sheetfig{margin:22px 0 40px}.sheetfig h2{font-size:22px;margin:0 0 8px}.sheetfig img{width:100%;height:auto;display:block;border:1px solid var(--rule)}
+.sheetfig{margin:22px 0 40px;scroll-margin-top:72px}.sheetfig h2{font-size:22px;margin:0 0 8px}.sheetfig img{width:auto;max-width:100%;max-height:calc(100vh - 170px);height:auto;display:block;margin:0 auto;border:1px solid var(--rule)}.sheetfig figcaption{display:none}
 .pgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}.pgrid figure{margin:0}.pgrid img{width:100%;height:auto}
 .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.cards>div{border:1px solid var(--ink);padding:14px 16px;background:#fff}
 .cards h3{margin:0 0 6px;font-size:18px}.cards p{margin:4px 0;font-size:15px}
