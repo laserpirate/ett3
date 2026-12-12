@@ -1,0 +1,20 @@
+{
+ "_note": "ett3 assignment page config v01, A3. Documents the A3 page in the generic schema. NOT buildable by build_assignment_v01: the live a3-groundtruth page was assembled by build_a3_v01 to v13, each editing marked blocks of the live HTML, so there is no page.json + fragment source to rebuild from and no rebuild diff could be run. Do not point build_assignment_v01 at this file until an A3 site_src exists.",
+ "status": "not_buildable_v01",
+ "slug": "a3-groundtruth",
+ "short": "A3",
+ "title": "A3 · Ground Truth",
+ "course_line": "ett3 · Assignment 3 · Ground Truth",
+ "credit": "ett3 group",
+ "draft": false,
+ "lane": "Z:/_F26_Fall-2026/2_ett3-26/Assignments-ett3/assignment-3_ground-truth",
+ "src": null,
+ "asset_prefix": "a3",
+ "cap_mb": 50,
+ "nav": [["#packet", "Packet"], ["#plans", "Site Plans"], ["#views", "Site Views"], ["#photos", "Site Photos"], ["#species", "Plant Species"],
+         ["#gsplat", "Splat Gallery"], ["#animations", "Animations"], ["#nest", "Nest Habitat Adaptation"]],
+ "sections_source_folders": {"final": "00_share/final_v04b", "splat": "01_src/final_work_v04b/splat", "atmos": "00_share/gsplat/atmos"},
+ "release_tags": ["a3-final-v04b"],
+ "live_size_mb": 445,
+ "software_line": "see the live page footer"
+}

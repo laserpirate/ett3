@@ -1,0 +1,19 @@
+{
+ "_note": "ett3 assignment page config v01. YAML in JSON syntax (JSON is valid YAML). Read by build_assignment_v01.py.",
+ "slug": "a4",
+ "short": "A4",
+ "title": "A4 · Experiment",
+ "course_line": "ett3 · Assignment 4 · Experiment",
+ "credit": "ett3 group",
+ "draft": true,
+ "lane": "Z:/_F26_Fall-2026/2_ett3-26/Assignments-ett3/GROUP-assignment-4_Experiment",
+ "src": "00_share/site_src_v01",
+ "works_cited_json": "08_docs/ett3-A4_works-cited_v01.json",
+ "asset_prefix": "a4",
+ "cap_mb": 40,
+ "nav": [["", "Overview"], ["4a-case-study/", "4a Case Study"], ["site-north-brooklyn/", "Site: North Brooklyn"], ["bridge/", "Bridge + Candidates"],
+         ["sheets/", "Sheets"], ["resources/", "Resources"], ["workspace/", "Group Workspace"]],
+ "software_line": "Software: Python (matplotlib, PyMuPDF), Claude. Map data: NYC Open Data, FEMA NFHL. Sources are listed on each page.",
+ "index_line": "Applied nucleation on landfills (Fresh Kills and the New Jersey Meadowlands) · North Brooklyn waterfront · 4a pin-up Fri Nov 20",
+ "release_tags": []
+}
