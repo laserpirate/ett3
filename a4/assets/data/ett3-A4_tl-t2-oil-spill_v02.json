@@ -1,0 +1,629 @@
+{
+ "title": "Greenpoint oil spill to restoration",
+ "categories": {
+  "industry": "Industry and pollution",
+  "law": "Law and cleanup",
+  "nca": "Restoration and access"
+ },
+ "eras": [
+  {
+   "from": 1850,
+   "to": 1978,
+   "label": "industrial creek"
+  },
+  {
+   "from": 1978,
+   "to": 2010,
+   "label": "spill found, lawsuits"
+  },
+  {
+   "from": 2010,
+   "to": 2026,
+   "label": "Superfund and restoration"
+  }
+ ],
+ "events": [
+  {
+   "id": "t2-1866",
+   "date": "1866",
+   "date_precision": "approx",
+   "title": "Refiners arrive on the creek",
+   "text": "Petroleum refiners began operating along Newtown Creek in the 1860s.",
+   "category": "industry",
+   "source_title": "Newtown Creek Alliance: Greenpoint Oil Spill",
+   "source_url": "https://www.newtowncreekalliance.org/greenpoint-oil-spill/",
+   "source_ids": [
+    "R1-017"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t2-1919",
+   "date": "1919",
+   "date_precision": "year",
+   "title": "Standard Yards fire",
+   "text": "Fire burned more than 20 acres of oil tanks at the refinery later run by Mobil.",
+   "category": "industry",
+   "source_title": "Newtown Creek Alliance: Greenpoint Oil Spill",
+   "source_url": "https://www.newtowncreekalliance.org/greenpoint-oil-spill/",
+   "source_ids": [
+    "R1-017"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t2-1930",
+   "date": "1930",
+   "date_precision": "year",
+   "title": "Creek in its present shape",
+   "text": "Channelized and bulkheaded; nearly the whole creek is bulkheaded today.",
+   "category": "industry",
+   "source_title": "NYC DEP: Newtown Creek",
+   "source_url": "https://www.nyc.gov/site/dep/water/newtown-creek.page",
+   "source_ids": [
+    "N073",
+    "N040"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t2-1950",
+   "date": "1950-10-05",
+   "date_precision": "day",
+   "title": "Greenpoint sewer explosion",
+   "text": "A sewer blew up at Manhattan Ave and Huron St; later read as the first sign of the spill.",
+   "category": "industry",
+   "source_title": "Newtown Creek Alliance: Greenpoint Oil Spill",
+   "source_url": "https://www.newtowncreekalliance.org/greenpoint-oil-spill/",
+   "source_ids": [
+    "R1-011"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t2-1966",
+   "date": "1966",
+   "date_precision": "year",
+   "title": "Mobil Brooklyn Refinery closes",
+   "text": "Refining stopped at 300 North Henry St; kept lots became a bulk storage terminal.",
+   "category": "industry",
+   "source_title": "Newtown Creek Alliance: Greenpoint Oil Spill",
+   "source_url": "https://www.newtowncreekalliance.org/greenpoint-oil-spill/",
+   "source_ids": [
+    "R1-017",
+    "R1-041"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t2-1967",
+   "date": "1967",
+   "date_precision": "year",
+   "title": "Newtown Creek treatment plant",
+   "text": "DEP Newtown Creek water resource recovery facility dates from 1967.",
+   "category": "industry",
+   "source_title": "NYC DEP: Newtown Creek",
+   "source_url": "https://www.nyc.gov/site/dep/water/newtown-creek.page",
+   "source_ids": [
+    "N073"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t2-1968",
+   "date": "1968",
+   "date_precision": "year",
+   "title": "Paragon terminal sold to Peerless",
+   "text": "The Texaco owned Paragon Oil terminal site was sold to Peerless Equities; a warehouse followed in 1969.",
+   "category": "industry",
+   "source_title": "NYS DEC: fact sheet, Former Paragon Oil Terminal, May 2017",
+   "source_url": "https://extapps.dec.ny.gov/data/der/factsheet/s224083pubmtg.pdf",
+   "source_ids": [
+    "R1-040"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t2-1978",
+   "date": "1978",
+   "date_precision": "year",
+   "title": "Greenpoint oil spill discovered",
+   "text": "Coast Guard sees the plume; estimates of 17 to 30 million gallons under about 55 acres.",
+   "category": "industry",
+   "source_title": "Newtown Creek Alliance: Greenpoint Oil Spill",
+   "source_url": "https://www.newtowncreekalliance.org/greenpoint-oil-spill/",
+   "source_ids": [
+    "N050",
+    "N051",
+    "R1-012"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t2-1979",
+   "date": "1979",
+   "date_precision": "year",
+   "title": "Mobil starts oil recovery",
+   "text": "Recovery began a year after discovery but stayed small through the 1980s.",
+   "category": "law",
+   "source_title": "Newtown Creek Alliance: Greenpoint Oil Spill",
+   "source_url": "https://www.newtowncreekalliance.org/greenpoint-oil-spill/",
+   "source_ids": [
+    "R1-015"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t2-1980",
+   "date": "1980",
+   "date_precision": "year",
+   "title": "BP terminal recovery system",
+   "text": "Free product recovery at 125 Apollo St began; about 3.5 million gallons by 2016.",
+   "category": "law",
+   "source_title": "NYS DEC: fact sheet, BP Terminal, Jan 2016",
+   "source_url": "https://extapps.dec.ny.gov/data/der/factsheet/s224082update.pdf",
+   "source_ids": [
+    "R1-041"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t2-1990",
+   "date": "1990",
+   "date_precision": "year",
+   "title": "Another 50,000 gallons spilled",
+   "text": "Mobil spill in one winter week led DEC to negotiate a new cleanup plan.",
+   "category": "industry",
+   "source_title": "Newtown Creek Alliance: Greenpoint Oil Spill",
+   "source_url": "https://www.newtowncreekalliance.org/greenpoint-oil-spill/",
+   "source_ids": [
+    "R1-015"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t2-2002",
+   "date": "2002",
+   "date_precision": "year",
+   "title": "Newtown Creek Alliance founded",
+   "text": "Active since 2002, eight years before the settlement; GCEF later funded its projects, not its founding.",
+   "category": "nca",
+   "source_title": "Newtown Creek Alliance: Our Mission",
+   "source_url": "https://www.newtowncreekalliance.org/our-mission/",
+   "source_ids": [
+    "N066",
+    "R1-001",
+    "R1-002",
+    "R1-003"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t2-2002b",
+   "date": "2002",
+   "date_precision": "year",
+   "title": "Riverkeeper boat patrol",
+   "text": "Riverkeeper found oil sheens on the creek and began an eight year campaign.",
+   "category": "law",
+   "source_title": "Riverkeeper: news release, 17 Nov 2010",
+   "source_url": "https://riverkeeper.org/news-events/news/stop-polluters/contaminated-sites/oil-spill-suit",
+   "source_ids": [
+    "R1-019"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t2-2004",
+   "date": "2004",
+   "date_precision": "year",
+   "title": "Riverkeeper sues ExxonMobil",
+   "text": "Federal suit under the Clean Water Act and RCRA, with Greenpoint residents as co-plaintiffs.",
+   "category": "law",
+   "source_title": "Newtown Creek Alliance: Greenpoint Oil Spill",
+   "source_url": "https://www.newtowncreekalliance.org/greenpoint-oil-spill/",
+   "source_ids": [
+    "N082",
+    "R1-019",
+    "R1-015"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t2-2005",
+   "date": "2005",
+   "date_precision": "year",
+   "title": "Texaco consent agreement",
+   "text": "Texaco took responsibility for the plume under the former Paragon terminal.",
+   "category": "law",
+   "source_title": "NYS DEC: fact sheet, Former Paragon Oil Terminal, May 2017",
+   "source_url": "https://extapps.dec.ny.gov/data/der/factsheet/s224083pubmtg.pdf",
+   "source_ids": [
+    "R1-040"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t2-2007a",
+   "date": "2007-02",
+   "date_precision": "month",
+   "title": "State notice of intent to sue",
+   "text": "The Attorney General named ExxonMobil, BP, Chevron, Keyspan and Phelps Dodge under RCRA.",
+   "category": "law",
+   "source_title": "Newtown Creek Alliance: Greenpoint Oil Spill",
+   "source_url": "https://www.newtowncreekalliance.org/greenpoint-oil-spill/",
+   "source_ids": [
+    "R1-016"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t2-2007",
+   "date": "2007-09-29",
+   "date_precision": "day",
+   "title": "Newtown Creek Nature Walk opens",
+   "text": "DEP walk designed by George Trakas.",
+   "category": "nca",
+   "source_title": "NYC DEP press release 07-32",
+   "source_url": "https://www.nyc.gov/html/dep/html/press_releases/07-32pr.shtml",
+   "source_ids": [
+    "N036"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t2-2010a",
+   "date": "2010-09-29",
+   "date_precision": "day",
+   "title": "Superfund listing",
+   "text": "EPA adds Newtown Creek to the National Priorities List.",
+   "category": "law",
+   "source_title": "US EPA Superfund Site Profile: Cleanup Progress",
+   "source_url": "https://cumulis.epa.gov/supercpad/SiteProfiles/index.cfm?fuseaction=second.schedule&id=0206282",
+   "source_ids": [
+    "N042"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t2-2010b",
+   "date": "2010-11-17",
+   "date_precision": "day",
+   "title": "ExxonMobil settlement",
+   "text": "Riverkeeper and AG Cuomo settle with ExxonMobil: USD 25 million, incl. a USD 19.5 million community fund (later GCEF).",
+   "category": "law",
+   "source_title": "Riverkeeper release, 17 Nov 2010",
+   "source_url": "https://riverkeeper.org/news-events/news/stop-polluters/contaminated-sites/oil-spill-suit",
+   "source_ids": [
+    "N054",
+    "N053",
+    "N055",
+    "R1-018",
+    "R1-024"
+   ],
+   "checked": true,
+   "pivot": true,
+   "promised": "full cleanup plus USD 19.5 million for Greenpoint"
+  },
+  {
+   "id": "t2-2011",
+   "date": "2011-03-01",
+   "date_precision": "day",
+   "title": "Consent decree in force",
+   "text": "ExxonMobil cleanup and reporting run under the 1 March 2011 consent decree.",
+   "category": "law",
+   "source_title": "ExxonMobil: GPRP progress update 2026",
+   "source_url": "https://corporate.exxonmobil.com/-/media/global/files/greenpoint/gprp-progress-update-2026.pdf",
+   "source_ids": [
+    "R1-038"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t2-2013",
+   "date": "2013-02",
+   "date_precision": "month",
+   "title": "GCEF administrator chosen",
+   "text": "NFWF and North Brooklyn Development Corporation run the fund for the State; renamed GCEF in March 2013.",
+   "category": "nca",
+   "source_title": "NY Attorney General: GCEF final report 2011-2024",
+   "source_url": "https://ag.ny.gov/sites/default/files/reports/gcef_finalreport_2024.pdf",
+   "source_ids": [
+    "R1-023",
+    "R1-022",
+    "R1-020"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t2-2014a",
+   "date": "2014-03",
+   "date_precision": "month",
+   "title": "First GCEF grants",
+   "text": "Small grants incl. USD 23,311 for the Living Dock and USD 24,735 for North Henry Street planning.",
+   "category": "nca",
+   "source_title": "NY Attorney General: GCEF final report 2011-2024",
+   "source_url": "https://ag.ny.gov/sites/default/files/reports/gcef_finalreport_2024.pdf",
+   "source_ids": [
+    "R1-022",
+    "R1-025",
+    "R1-026"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t2-2014b",
+   "date": "2014",
+   "date_precision": "year",
+   "title": "Record of Decision, Paragon site",
+   "text": "DEC decision guides the Chevron/Texaco cleanup: recovery wells, treatment, vapor control.",
+   "category": "law",
+   "source_title": "NYS DEC: fact sheet, Former Paragon Oil Terminal, May 2017",
+   "source_url": "https://extapps.dec.ny.gov/data/der/factsheet/s224083pubmtg.pdf",
+   "source_ids": [
+    "R1-040"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t2-2015",
+   "date": "2015",
+   "date_precision": "year",
+   "title": "First Living Dock",
+   "text": "Floating habitat near North Henry St, funded by GCEF. Size: 200 sq ft (NCA) or 185 sq ft (GCEF report).",
+   "category": "nca",
+   "source_title": "Newtown Creek Alliance: The Living Dock",
+   "source_url": "https://www.newtowncreekalliance.org/the-living-dock/",
+   "source_ids": [
+    "N057",
+    "R1-025"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t2-2015b",
+   "date": "2015",
+   "date_precision": "year",
+   "title": "GCEF grant for Kingsland Wildflowers",
+   "text": "USD 971,782 to NYC Audubon and NCA for a green roof on the Broadway Stages building.",
+   "category": "nca",
+   "source_title": "NY Attorney General: GCEF final report 2011-2024",
+   "source_url": "https://ag.ny.gov/sites/default/files/reports/gcef_finalreport_2024.pdf",
+   "source_ids": [
+    "R1-010",
+    "R1-007"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t2-2016",
+   "date": "2016",
+   "date_precision": "year",
+   "title": "Ribbed mussel survey",
+   "text": "NCA survey of mussels on the creek edge.",
+   "category": "nca",
+   "source_title": "Newtown Creek Alliance: Filter Feeder Habitat",
+   "source_url": "https://www.newtowncreekalliance.org/bulkhead-habitats/",
+   "source_ids": [
+    "N058"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t2-2016b",
+   "date": "2016-02",
+   "date_precision": "month",
+   "title": "North Henry Street plan done",
+   "text": "NCA plan for a 340 ft street end shoreline on the No Name tributary, GCEF funded.",
+   "category": "nca",
+   "source_title": "Newtown Creek Alliance: North Henry Street",
+   "source_url": "https://www.newtowncreekalliance.org/north-henry-street/",
+   "source_ids": [
+    "R1-026"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t2-2016c",
+   "date": "2016-09",
+   "date_precision": "month",
+   "title": "Kingsland Wildflowers opens",
+   "text": "Green roof at 520 Kingsland Ave, owned by Broadway Stages and built by Alive Structures; second roof by Aug 2017.",
+   "category": "nca",
+   "source_title": "Greenroofs.com: Project of the Week, 16 Jul 2018",
+   "source_url": "https://greenroofs.com/2018/07/17/greenroofs-com-project-of-the-week-for-july-16-2018-kingsland-wildflowers-green-roof-community-space",
+   "source_ids": [
+    "R1-008",
+    "R1-006",
+    "R1-005"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t2-2017a",
+   "date": "2017-03",
+   "date_precision": "month",
+   "title": "12.9 million gallons recovered",
+   "text": "Total recovered from soils and creek since 1978, per NCA.",
+   "category": "law",
+   "source_title": "Newtown Creek Alliance: Greenpoint Oil Spill",
+   "source_url": "https://www.newtowncreekalliance.org/greenpoint-oil-spill/",
+   "source_ids": [
+    "R1-014"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t2-2017",
+   "date": "2017-06-30",
+   "date_precision": "day",
+   "title": "CSO Long Term Control Plan submitted",
+   "text": "DEP plan; DEC approves it on 27 Jun 2018.",
+   "category": "law",
+   "source_title": "NYC DEP: Newtown Creek fact sheet",
+   "source_url": "https://www.nyc.gov/assets/dep/downloads/pdf/water/nyc-waterways/newtown-creek/newtown-creek-fact-sheet.pdf",
+   "source_ids": [
+    "N070"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t2-2018a",
+   "date": "2018",
+   "date_precision": "year",
+   "title": "Bulkhead habitats in Dutch Kills",
+   "text": "Pilot with Riverkeeper, Billion Oyster Project and Situ.",
+   "category": "nca",
+   "source_title": "Newtown Creek Alliance: Filter Feeder Habitat",
+   "source_url": "https://www.newtowncreekalliance.org/bulkhead-habitats/",
+   "source_ids": [
+    "N059"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t2-2018b",
+   "date": "2018-09",
+   "date_precision": "month",
+   "title": "Second Living Dock, English Kills",
+   "text": "Built summer 2018, placed in September.",
+   "category": "nca",
+   "source_title": "Newtown Creek Alliance: The Living Dock",
+   "source_url": "https://www.newtowncreekalliance.org/the-living-dock/",
+   "source_ids": [
+    "N057"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t2-2018c",
+   "date": "2018",
+   "date_precision": "year",
+   "title": "Newtown Creek Vision Plan",
+   "text": "With Riverkeeper and Perkins+Will: 85 projects.",
+   "category": "nca",
+   "source_title": "Newtown Creek Alliance: Newtown Creek Vision Plan",
+   "source_url": "https://www.newtowncreekalliance.org/newtown-creek-vision-plan/",
+   "source_ids": [
+    "N064"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t2-2021",
+   "date": "2021-04-12",
+   "date_precision": "day",
+   "title": "EPA decision: OU2 (sewer overflows)",
+   "text": "No further action beyond DEP's control plan, with monitoring.",
+   "category": "law",
+   "source_title": "US EPA Superfund Site Profile: Cleanup Activities",
+   "source_url": "https://cumulis.epa.gov/supercpad/SiteProfiles/index.cfm?fuseaction=second.cleanup&id=0206282",
+   "source_ids": [
+    "N044"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t2-2021b",
+   "date": "2021-06-21",
+   "date_precision": "day",
+   "title": "Nature Walk extension opens",
+   "text": "DEP extension over Whale Creek to Kingsland Ave.",
+   "category": "nca",
+   "source_title": "NYC DDC press release, 21 Jun 2021",
+   "source_url": "https://www.nyc.gov/site/ddc/about/press-releases/2021/pr-062121-NatureWalk.page",
+   "source_ids": [
+    "N037"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t2-2024a",
+   "date": "2024",
+   "date_precision": "year",
+   "title": "Whale Creek oyster cages finished",
+   "text": "Multiyear initiative with Billion Oyster Project.",
+   "category": "nca",
+   "source_title": "Newtown Creek Alliance: Filter Feeder Habitat",
+   "source_url": "https://www.newtowncreekalliance.org/bulkhead-habitats/",
+   "source_ids": [
+    "N060"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t2-2024c",
+   "date": "2024-09-25",
+   "date_precision": "day",
+   "title": "GCEF closes",
+   "text": "State reports USD 68.6 million invested (USD 18.2 million in grants plus match): 77 grants, 50 projects.",
+   "category": "nca",
+   "source_title": "NY Attorney General: press release, 25 Sep 2024",
+   "source_url": "https://ag.ny.gov/press-release/2024/attorney-general-james-and-dec-interim-commissioner-mahar-announce-completion",
+   "source_ids": [
+    "R1-037",
+    "R1-021"
+   ],
+   "checked": true,
+   "delivered": "77 grants, 50 projects, USD 68.6 million with match"
+  },
+  {
+   "id": "t2-2024b",
+   "date": "2024-12-26",
+   "date_precision": "day",
+   "title": "ExxonMobil sells 400 Kingsland Ave",
+   "text": "Its last waterfront parcel on the creek, 10 acres.",
+   "category": "industry",
+   "source_title": "Newtown Creek Alliance. How Can 400 Kingsland Benefit Greenpoint?",
+   "source_url": "https://www.newtowncreekalliance.org/?p=10448",
+   "source_ids": [
+    "T010"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t2-2025",
+   "date": "2025-01-16",
+   "date_precision": "day",
+   "title": "EPA decision: OU4 East Branch",
+   "text": "Interim cleanup: dredge, cap, seal bulkheads.",
+   "category": "law",
+   "source_title": "US EPA Superfund Site Profile: Cleanup Activities",
+   "source_url": "https://cumulis.epa.gov/supercpad/SiteProfiles/index.cfm?fuseaction=second.cleanup&id=0206282",
+   "source_ids": [
+    "N045",
+    "N046"
+   ],
+   "checked": true
+  },
+  {
+   "id": "t2-2025b",
+   "date": "2025",
+   "date_precision": "year",
+   "title": "Over 13 million gallons recovered",
+   "text": "ExxonMobil reports about 9.25 million gallons of its own; all parties together over 13 million.",
+   "category": "law",
+   "source_title": "ExxonMobil: GPRP progress update 2026",
+   "source_url": "https://corporate.exxonmobil.com/-/media/global/files/greenpoint/gprp-progress-update-2026.pdf",
+   "source_ids": [
+    "R1-038",
+    "R1-039"
+   ],
+   "checked": true,
+   "delivered": "over 13 million gallons recovered of 17 to 30 million spilled"
+  },
+  {
+   "id": "t2-2026",
+   "date": "2026",
+   "date_precision": "year",
+   "title": "TIDALS summer research fellowship",
+   "text": "Paid fellowship for ages 18 to 25 (2026 call).",
+   "category": "nca",
+   "source_title": "Newtown Creek Alliance: 2026 TIDALS Summer Research Fellowship",
+   "source_url": "https://www.newtowncreekalliance.org/2026-tidals-summer-research-fellowship/",
+   "source_ids": [
+    "N062"
+   ],
+   "checked": true
+  }
+ ]
+}
