@@ -49,7 +49,7 @@ def nav(cur, depth):
 
 def foot(stamp, depth):
     return ('<footer>Built %s · ett3 group · draft for group review · <a href="https://github.com/laserpirate/ett3">repo</a><br>'
-            'Software: Python (matplotlib, PyMuPDF), Claude. Map data: NYC Open Data, FEMA NFHL. Sources are listed on each page.</footer></div>\n'
+            'Software: ArcGIS Pro (all maps), Python (matplotlib, PyMuPDF), Claude. Map data: NYC Open Data, FEMA NFHL, NYS, NJDEP, US Census TIGER. Sources are listed on each page.</footer></div>\n'
             '<div id="lb" role="dialog" aria-label="Image viewer"><div class="bar"><span></span><button type="button" class="pv" aria-label="Previous">Prev</button>'
             '<button type="button" class="nx" aria-label="Next">Next</button><a class="full" href="#">full size</a><button type="button" class="x" aria-label="Close">Close</button></div>'
             '<div class="fig"><img alt="" data-src="lightbox"></div></div><script src="%sa4.js"></script></body></html>\n' % (e(stamp), "../" * depth))
