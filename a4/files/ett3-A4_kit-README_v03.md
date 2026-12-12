@@ -95,6 +95,6 @@ Optional swap: Aglet Mono for labels and numbers, if you hold a licence. It is a
 
 ## Privacy
 
-No personal names, user names, email addresses or local paths in any file. The Illustrator owner field (`%%For`) is blank, and every file, including the inside of the zip and the decoded PDF and AI streams, was scanned before release. Sheets carry a blank `[group line]` for the group to fill in.
+No personal names, user names, email addresses or local paths in any file. The Illustrator owner field is blank, and every file, including the inside of the zip and the decoded PDF and AI streams, was scanned before release. Sheets carry a blank `[group line]` for the group to fill in.
 
 ett3 group
