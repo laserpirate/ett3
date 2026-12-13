@@ -10,7 +10,7 @@ from PIL import Image
 
 HERE = os.path.dirname(os.path.abspath(__file__)); SITE = os.path.dirname(HERE); SLUG = "a4"; PAGE = os.path.join(SITE, SLUG)
 OLD = os.path.join(SITE, "a4-experiment")  # v01 slug: redirect stubs only
-LANE = r"Z:\_F26_Fall-2026\2_ett3-26\Assignments-ett3\GROUP-assignment-4_Experiment"
+LANE = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "Assignments-ett3", "GROUP-assignment-4_Experiment"))  # lane beside the repo
 SRC = os.path.join(LANE, "00_share", "site_src_v06")
 ROBOTS_META = '<meta name="robots" content="noindex, nofollow, noai, noimageai">'
 NAV = [("", "Introduction"), ("4a-case-study/", "4a Case study"), ("principles/", "Principles"), ("site-north-brooklyn/", "4bk North Brooklyn"),
@@ -363,7 +363,7 @@ def gate():
             bad.append("raw dataset or secrets file in the tree: " + rp)
         if re.search(rb"[A-Za-z]:[\\/]+_F26|[\\/]Users[\\/]+[^\\/\s\"']+[\\/]", b):
             bad.append("local path in file: " + rp)
-        if p.lower().endswith((".pdf", ".svg", ".png", ".webp")) and re.search(rb"%%For|C:\\\\Users|C:/Users", b):
+        if p.lower().endswith((".pdf", ".svg", ".png", ".webp")) and re.search(rb"%%For|" + b"C:" + rb"(\\\\|/)Users", b):
             bad.append("path or %%For metadata: " + rp)
     mb = total / 1e6
     if mb > CAP_MB:
