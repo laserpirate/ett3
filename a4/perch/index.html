@@ -23,6 +23,10 @@
 <tr><td>microSD card, 16 GB</td><td>storage</td><td>$18.95</td></tr>
 <tr><td>cam buckle straps, 1 in x 6 ft, pack of four</td><td>tree strap</td><td>$10.99</td></tr>
 <tr><td><b>Total for one module</b></td><td>before tax and shipping</td><td><b>$231.04</b></td></tr></table></div></section>
+<script>
+/* keys go to the frame in view: D or Space demo, R reset, B dark, L labels */
+document.addEventListener("keydown",function(e){if(e.ctrlKey||e.metaKey||e.altKey||e.target.closest&&e.target.closest("button,a,input")&&e.key===" ")return;var k=e.key.toLowerCase(),b=null,s=.5;if([" ","d","r","b","l"].indexOf(k)<0||document.querySelector("#lb.on"))return;[].forEach.call(document.querySelectorAll(".pf iframe"),function(f){var r=f.getBoundingClientRect(),v=(Math.min(r.bottom,innerHeight)-Math.max(r.top,0))/Math.min(r.height,innerHeight);if(v>s){s=v;b=f}});if(!b)return;var p=b.contentWindow.PERCH;if(!p)return;if(k===" ")e.preventDefault();if(!e.repeat)p.key(k)});
+</script>
 
 <div class="pn"><a class="btn" href="../sheets/">Previous: Sheets</a><a class="btn nx" href="../notes/">Next: Notes</a></div>
 <footer>Tree forms: course plant kit traces; Trees typeface by Katie Holten (About Trees, 2015). Software: ArcGIS Pro, Illustrator, InDesign, Python, Chromium, Claude. Map data: NYC Open Data, FEMA NFHL, NYS, NJDEP, US Census TIGER; terrain USGS 3DEP. Full sources on the Resources page.<br>Bird song in the demos: American Robin, Yellowstone sound library, National Park Service, public domain, <a href="https://commons.wikimedia.org/wiki/File:Yellowstone_sound_library_-_American_Robin_-_001.mp3">https://commons.wikimedia.org/wiki/File:Yellowstone_sound_library_-_American_Robin_-_001.mp3</a>.</footer></div>
